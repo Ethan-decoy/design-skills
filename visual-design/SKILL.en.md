@@ -1,13 +1,17 @@
 ---
 name: visual-design
-description: "Design, improve, or review the visual presentation of software interfaces. Use for UI/UX work, new pages or components, and requests for aesthetic review or professional visual redesign involving composition, hierarchy, typography, color, or style."
+description: "Design, improve, or review the visual presentation of software interfaces. Use when the user asks for an aesthetic review or when UI/UX work requires decisions about layout, composition, visual hierarchy, typography, color, or style."
 ---
 
 # Visual Design
 
 This is an English translation of [SKILL.md](SKILL.md). The Chinese original is the primary version for maintenance and validation.
 
-Use the existing interface, real content, brand assets, and the user's requirements to determine who the software is for, what they most need to see clearly, and how the product should feel. Follow confirmed design conventions. Identify concrete relationships worth borrowing from reference images, such as the proportion of images to text, the rhythm of whitespace, or the areas occupied by different colors. Apply them to this product's content.
+Use the existing interface, real content, brand assets, and user requirements to identify the audience, reading priorities, and intended product character. Follow confirmed design conventions. Apply useful image-to-text proportions, whitespace rhythms, or color relationships from reference images to the current content.
+
+## Plan layout from tasks and content
+
+When choosing a page structure, use the main task, information that must be visible together, and action order to arrange the primary area, supporting areas, and controls. Use the minimum usable widths of real content and controls, plus gaps and margins, to decide when areas can sit side by side or should reflow. For layout selection or narrow-screen tradeoffs, read [layout choices and checks (Chinese)](references/layout-decisions.md).
 
 ## Express the product's character visually
 
@@ -19,6 +23,6 @@ Give colors and graphics clear roles. Compare how much space accent colors occup
 
 ## Build, improve, and review
 
-Read the whole request to decide what to deliver. “Build a page for me to look at” calls for a viewable page. “Take a look and fix it” calls for changes to the existing work. When the user wants a design proposal, provide a visual or description they can evaluate. When improving existing work, retain worthwhile visual qualities and prioritize the relationships that most affect the product's character or the recognition of information. When you can render the interface, inspect it with relevant viewport widths, real content, or overlapping states.
+Use the full request to decide what to deliver. “Build a page for me to look at” calls for a viewable page. “Take a look and fix it” calls for changes to the existing work. Explain layout choices that affect the task when proposing a design. Preserve worthwhile visual qualities when making improvements. When rendering is possible, inspect relevant widths, real content, and overlapping states.
 
 Give feedback in the conversation when the user asks only for an evaluation or to discuss possible changes. Identify the specific area, what you see, how it affects the design goal, and which choices are worth retaining or changing. Distinguish departures from confirmed conventions from optional style suggestions. When you have only style code, mark conclusions that depend on rendering as pending.

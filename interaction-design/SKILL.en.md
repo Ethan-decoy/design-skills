@@ -1,19 +1,19 @@
 ---
 name: interaction-design
-description: "Design, improve, or review software interactions. Use for UI/UX work that requires decisions about task flows, control behavior, state feedback, or recovery, and for reviews of whether an existing flow is coherent and its timing feels natural."
+description: "Design, improve, or review software interactions. Use for UI/UX tasks involving task paths, control behavior, keyboard focus, state feedback, interaction timing, or recovery, including continuity across pages, panes, and window sizes."
 ---
 
 # Interaction Design
 
 This is an English translation of [SKILL.md](SKILL.md). The Chinese original is the primary version for maintenance and validation.
 
-Start with the task the user needs to complete. Consider the existing interface, business rules, and system capabilities. Determine where users enter, what context they bring, and how they know the task is complete. Across pages, make the next step easy to find and let users return to the relevant item to continue their work.
+Use the task, existing interface, business rules, and system capabilities to identify the entry point, context, and sign of completion. When layout affects operation, identify what must be visible together, which actions depend on each other, and which item, inputs, and focus to restore when going back or reflowing.
 
 ## Connect actions with feedback
 
-For a particular action, work out the current state, available actions, system response, and what the user can do next. Cover waiting, partial completion, failure, retry, or departure as the real task requires. Present feedback where users can connect it to the action they just took. For asynchronous work, distinguish a request acknowledgment, a confirmed result, and a result that is still pending. Make sure the system can support any cancellation, undo, or retry the interface promises.
+For key actions, identify the state, available actions, feedback, and next step. Cover waiting, partial completion, failure, and departure when relevant. Put feedback where users can connect it to the action. For asynchronous work, distinguish acknowledgment, an unconfirmed result, and a confirmed result. Match cancellation, undo, and retry to system capabilities. For uncertain results, empty states, returning between panes, or keyboard focus in popups, read [states, feedback, and focus (Chinese)](references/states-and-focus.md).
 
-Use the frequency, consequences, and recoverability of an action to decide when to execute it immediately, offer undo, or ask for confirmation. If saving fails, for example, retain the user's input in place, explain what still needs to be saved, and give them a way to resume the task. When states can coexist, convey their meanings and available actions to visual design. A selected record may also be awaiting review.
+Choose immediate execution, undo, or confirmation based on frequency, consequences, and recoverability. After a failed save, retain input, explain what still needs saving, and offer a way to resume. When states coexist, give each a clear meaning and available actions. A record can be selected and awaiting review.
 
 Use focus, spatial continuity, and appropriate transitions to express the start and result of an action. During a sequence of actions, watch whether feedback keeps up with input and whether users have to wait for a previous animation after the next step becomes available. Handle keyboard focus, touch, or pointer input as appropriate. Keep state changes recognizable with reduced motion. For chart filters or linked selections, specify what subset of the data changes and what to restore when the selection is cleared.
 
