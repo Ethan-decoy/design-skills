@@ -1,7 +1,7 @@
 interface:
   display_name: "视觉设计"
-  short_description: "依据任务与真实内容规划界面布局，设计和审查视觉层级、排版、色彩与风格"
-  default_prompt: "使用 $visual-design，结合任务、真实内容和项目约定，完成我提出的界面布局、视觉设计或审查。"
+  short_description: "用真实内容构建与改进界面，处理构图、排印、图像与响应式布局"
+  default_prompt: "使用 $visual-design，围绕用户的主要任务，用真实内容安排界面层级与细节，在实际尺寸下复核。"
 
 policy:
   allow_implicit_invocation: true

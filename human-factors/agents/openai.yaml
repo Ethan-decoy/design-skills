@@ -1,0 +1,7 @@
+interface:
+  display_name: "人因工程与用户验证"
+  short_description: "排查操作负担与交接差错，设计用户测试或解读任务表现和审美偏好"
+  default_prompt: "使用 $human-factors，结合目标用户、实际任务和已有记录，说明证据支持什么决定，还有什么值得验证。"
+
+policy:
+  allow_implicit_invocation: true

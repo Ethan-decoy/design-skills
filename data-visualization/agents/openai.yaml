@@ -1,7 +1,7 @@
 interface:
   display_name: "数据可视化"
-  short_description: "判断任务是否需要图表，并按读者的问题和数据口径设计或审查图形表达"
-  default_prompt: "使用 $data-visualization，根据我提出的任务判断是否需要图表，并按适用依据完成所需的设计、改进或审查。"
+  short_description: "判断是否值得作图，按读者任务设计或核对图表的口径、尺度与编码"
+  default_prompt: "使用 $data-visualization，按我的问题和数据条件判断是否作图，设计或复核所需的数据表达。"
 
 policy:
   allow_implicit_invocation: true

@@ -2,70 +2,67 @@
 
 [中文](README.md) · [English](README.en.md)
 
-Agent Skills for building, improving, and reviewing software interfaces and data visualizations. They can be used independently or together by tools that support Agent Skills.
+Independent [Agent Skills](https://agentskills.io/specification) for conceiving, building, and reviewing software interfaces. Choose by the work you want delivered.
 
-## Skills
+**The current source contains seven skills and has not been released.** The [v0.2.0 release](https://github.com/Ethan-decoy/design-skills/releases/tag/v0.2.0) contains the original Visual Design, Interaction Design, and Data Visualization skills. Use this checkout to try the revised collection.
 
-| Skill | Purpose | Status |
+## Choose by decision and evidence
+
+Identify the decision the user needs. A page can contain charts, colors, and controls while the request concerns only one of them. Combine skills when the work calls for independently verifiable outcomes.
+
+| Request | Skill | Evidence of a useful result |
 | --- | --- | --- |
-| [visual-design · Visual Design](visual-design/SKILL.en.md) | Use the task and real content to plan layouts and shape visual hierarchy, typography, and color. | Released in `v0.2.0` |
-| [interaction-design · Interaction Design](interaction-design/SKILL.en.md) | Design and walk through task flows, control behavior, state feedback, and recovery. | Released in `v0.2.0` |
-| [data-visualization · Data Visualization](data-visualization/SKILL.en.md) | Decide whether a chart is useful and design or verify the graphic against the reader's task and metric definitions. | Released in `v0.2.0` |
+| Establish or change the product’s visual language | [art-direction · Art Direction](art-direction/SKILL.en.md) | A key scene conveys the intended feeling. The treatment can adapt to different content. |
+| Turn content into screens and components | [visual-design · Visual Design](visual-design/SKILL.en.md) | Hierarchy and grouping survive actual sizes, reflow, and content changes. |
+| Decide how interface colors work together | [color-design · Interface Color Design](color-design/SKILL.en.md) | Colors work on their actual backgrounds and in the relevant themes and states. |
+| Organize navigation and determine how the system responds | [interaction-design · Interaction Design](interaction-design/SKILL.en.md) | The path identifies the target, feedback, and recovery at each relevant step. |
+| Decide how to present and compare data | [data-visualization · Data Visualization](data-visualization/SKILL.en.md) | The format serves a purpose. Readings, scales, and legends match the metric definitions. |
+| Judge the aesthetics of existing work or choose a draft | [design-critique · Design Critique](design-critique/SKILL.en.md) | Visible details support or challenge a judgment, with strengths to preserve and costs of change. |
+| Investigate errors or evaluate people's performance and experience | [human-factors · Human Factors and User Evaluation](human-factors/SKILL.en.md) | Observations are distinguished from hypotheses and grounded in the relevant users, tasks, feedback, or study plan. |
 
-## Language
+## When similar requests need different skills
 
-Chinese is the primary language for maintenance and validation. Each skill uses the Chinese `SKILL.md` as its entry point. The English translations are linked above for reference.
+- **“Which version is better?”** Choosing among directions during a creative assignment belongs to Art Direction. Judging existing drafts as a separate assignment belongs to Design Critique. Finding out what an audience prefers calls for user evaluation. Fixing a line break in the chosen draft calls for Visual Design.
+- **“The color is wrong.”** Data Visualization decides which value a shade represents. Interface Color Design checks text against a fixed background. Visual Design can apply existing colors during layout.
+- **“I can’t find the entry.”** Interaction Design handles where it belongs and what it is called. Visual Design handles an entry pushed off a narrow screen. User evaluation identifies where newcomers actually go astray.
 
-## Installation
+Each skill checks its own work. Leave originals intact when asked for advice alone. For changes, follow the requested scope. If the cause is unclear, check the most informative evidence first, such as the same page at two widths.
 
-Download the ZIP for the skill you want or use the source folder for that version.
+## Use one skill or combine them
 
-| Skill | Archive | Versioned source |
+Name a skill directly or let a supporting tool [match names and descriptions](https://agentskills.io/home#how-do-agent-skills-work). Actual invocation depends on the client and task. Each line is a separate request.
+
+```text
+This type tester feels generic. Explore two directions based on the letterforms. Show small visual studies first.
+Critique these two type testers for independent publishers. Which would you choose? Leave the originals intact.
+Build the specimen page in the chosen style. Test a longer sentence on a phone.
+Design light and dark themes for the proofing desk. An order can be selected and flagged at once.
+We miss pending orders during shift changes. Investigate why and design a task to test improvements.
+Use data-visualization to review the denominator and missing data labels in this monthly report. Feedback only.
+```
+
+- Combine Art Direction with Visual Design to explore a new direction and realize it in a screen. For a line break in an existing style, Visual Design is sufficient.
+- Pair Visual Design with Interaction Design for workspace layout and behavior. Rearranging panels around unchanged charts leaves the charts intact. Use Data Visualization when the graphic or data meaning needs attention.
+- All three original names remain valid. For a dedicated aesthetic critique previously requested through `visual-design`, try `design-critique`. Each original skill can still check and improve work within its own scope.
+
+## Installation and language
+
+Import the complete source folder of each skill you want or copy it to a location scanned by your tool. Include its `references/`. Tools following the `.agents/skills/` convention can use `~/.agents/skills/` for user scope or `.agents/skills/` for project scope. Check for local changes before updating. The repository root, `evals/`, and `research/` are unnecessary for installation. [Client discovery guide](https://agentskills.io/client-implementation/adding-skills-support#where-to-scan)
+
+Each folder has one standard entry point, the Chinese `SKILL.md`. The linked `SKILL.en.md` files are translations. References in Chinese are read on demand. The `agents/` folder provides optional interface metadata. Each skill works without the others.
+
+### Released version
+
+| v0.2.0 | Archive | Versioned source |
 | --- | --- | --- |
 | `visual-design` | [Download ZIP](https://github.com/Ethan-decoy/design-skills/releases/download/v0.2.0/visual-design-v0.2.0.zip) | [v0.2.0](https://github.com/Ethan-decoy/design-skills/tree/v0.2.0/visual-design) |
 | `interaction-design` | [Download ZIP](https://github.com/Ethan-decoy/design-skills/releases/download/v0.2.0/interaction-design-v0.2.0.zip) | [v0.2.0](https://github.com/Ethan-decoy/design-skills/tree/v0.2.0/interaction-design) |
 | `data-visualization` | [Download ZIP](https://github.com/Ethan-decoy/design-skills/releases/download/v0.2.0/data-visualization-v0.2.0.zip) | [v0.2.0](https://github.com/Ethan-decoy/design-skills/tree/v0.2.0/data-visualization) |
 
-After extracting the archive, import the entire skill folder into your tool or copy it into a skill directory that your tool scans. Keep `SKILL.md` directly inside the named skill folder. For tools that follow the `.agents/skills/` convention, use `~/.agents/skills/` for user scope or the project's `.agents/skills/` for project scope. Follow your tool's instructions for installing and enabling skills. [Agent Skills client guide](https://agentskills.io/client-implementation/adding-skills-support#where-to-scan)
-
-Download checksums are listed in `SHA256SUMS.txt` on the release page. [v0.2.0 release](https://github.com/Ethan-decoy/design-skills/releases/tag/v0.2.0)
-
-## Usage
-
-Select a skill in your tool or specify its name in the request. Each line is a separate example.
-
-```text
-Use visual-design to improve the hierarchy of the photo review page so the photo, part number, and review status are easy to distinguish.
-Use interaction-design to walk through recovery after a failed save and see how the user can continue.
-Use data-visualization to review this monthly trend chart and check the scale, missing values, and growth against the original table.
-```
-
-### Automatic invocation
-
-Tools that support automatic invocation can load skills by matching the request to their descriptions. A single review request can cover the interface, workflow, and chart together. [How Agent Skills are loaded](https://agentskills.io/home#how-do-agent-skills-work)
-
-```text
-Review this dashboard from an aesthetic and UI/UX perspective. What would you improve about the information hierarchy, filtering flow, and trend chart?
-```
-
-## Contents
-
-Each skill uses `SKILL.md` as its entry point. The current source also includes an English translation, optional interface metadata, and references to consult as the task requires. Visual Design is shown as an example.
-
-```text
-visual-design/
-├── SKILL.md
-├── SKILL.en.md
-├── agents/
-│   └── openai.yaml
-└── references/
-    └── layout-decisions.md
-```
-
-The research note uses a part photo review page to show how composition, typography, and color convey a product's character. [Visual design research note in Chinese](research/visual-design.md)
+Checksums are in `SHA256SUMS.txt` on the [release page](https://github.com/Ethan-decoy/design-skills/releases/tag/v0.2.0).
 
 ## Validation and feedback
 
-Release checks for `v0.2.0` cover skill format, translation alignment, reference paths, the individual archives, and checksums. Independent walkthroughs included CSV exports, chart reviews, layout reflow, and unconfirmed submissions. Skill load records can verify automatic selection in live sessions.
+The [evaluation guide and cases (Chinese)](evals/README.md) distinguish selection, observed invocation, and output quality. The [visual design research note (Chinese)](research/visual-design.md) explores how to express product character through the interface.
 
-Share your use case, how the skill was invoked, and what happened. [File an issue](https://github.com/Ethan-decoy/design-skills/issues)
+Share the use case, skills actually loaded, and result. [File an issue](https://github.com/Ethan-decoy/design-skills/issues)

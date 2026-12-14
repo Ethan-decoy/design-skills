@@ -1,24 +1,30 @@
 ---
 name: interaction-design
-description: "Design, improve, or review software interactions. Use for UI/UX tasks involving task paths, control behavior, keyboard focus, state feedback, interaction timing, or recovery, including continuity across pages, panes, and window sizes."
+description: "Design, implement, or walk through software navigation and behavior. Organize menus and entry points, specify controls, focus, linked views, state transitions, and failure recovery. Skip layout alone and user study planning alone."
 ---
 
 # Interaction Design
 
 This is an English translation of [SKILL.md](SKILL.md). The Chinese original is the primary version for maintenance and validation.
 
-Use the task, existing interface, business rules, and system capabilities to identify the entry point, context, and sign of completion. When layout affects operation, identify what must be visible together, which actions depend on each other, and which item, inputs, and focus to restore when going back or reflowing.
+Start where users would recognize an entry point. Use business rules and system capabilities to define completion. For menu grouping, labels, or routes from several entry points, read [navigation and information organization (Chinese)](references/navigation.md). If a narrow screen just pushes an entry out of view, keep its route and fix the layout first.
 
-## Connect actions with feedback
+## Make the outcome predictable
 
-For key actions, identify the state, available actions, feedback, and next step. Cover waiting, partial completion, failure, and departure when relevant. Put feedback where users can connect it to the action. For asynchronous work, distinguish acknowledgment, an unconfirmed result, and a confirmed result. Match cancellation, undo, and retry to system capabilities. For uncertain results, empty states, returning between panes, or keyboard focus in popups, read [states, feedback, and focus (Chinese)](references/states-and-focus.md).
+- **When does it take effect?** Distinguish browsing, selecting, and acting. An inexpensive, instant preview can follow focus. Consider explicit activation if passing through options would repeatedly start slow requests or change data.
+- **Which items are affected?** When users change pages or filters, can they tell whether hidden selections count? For linked views, decide what changes, what stays fixed, and what clearing the selection or filter restores.
+- **What can be reversed?** Frequent, easily reversible actions can take effect immediately with undo. For actions with serious consequences that are hard to reverse, let users check the scope and exceptions first, especially when a batch can only be undone item by item.
 
-Choose immediate execution, undo, or confirmation based on frequency, consequences, and recoverability. After a failed save, retain input, explain what still needs saving, and offer a way to resume. When states coexist, give each a clear meaning and available actions. A record can be selected and awaiting review.
+## Help users continue
 
-Use focus, spatial continuity, and appropriate transitions to express the start and result of an action. During a sequence of actions, watch whether feedback keeps up with input and whether users have to wait for a previous animation after the next step becomes available. Handle keyboard focus, touch, or pointer input as appropriate. Keep state changes recognizable with reduced motion. For chart filters or linked selections, specify what subset of the data changes and what to restore when the selection is cleared.
+Distinguish acknowledgment, an uncertain outcome, and a confirmed result. Explain what the system will do next and when users need to act. Preserve input on failure. Make unfinished items and recovery paths discoverable even after filtering or closing the panel. Offer cancellation, undo, and retry only as supported.
+
+For bulk selection, asynchronous feedback, empty states, focus, return paths, dragging, or motion, consult the relevant sections of [states, feedback, and focus (Chinese)](references/states-and-focus.md).
 
 ## Walk through and deliver
 
-When building or improving an interaction, implement the main path and relevant branches in the requested flow design, prototype, or running interface. When there is an interactive artifact, start from the normal entry point and work toward the task goal. Check relevant returns, error recovery, or interruptions, and observe where input, selection, and focus end up.
+When building or improving an interaction, implement the key path and relevant branches in the requested plan, prototype, or working interface. Where safe to test, use the intended input methods to complete the task. Revisit relevant interruptions, returns, and recovery.
 
-When reviewing an existing interaction, describe in the conversation the user's starting state, their action, the observed feedback, where the flow is smooth or blocked, and what could improve it. Prioritize problems that affect task completion or repeatedly occur on frequently used paths. Screenshots can support judgments about entry points and visible states. Use a walkthrough or recording as evidence for responses, timing, and recovery. With only static material, mark those judgments as pending verification.
+When the interface updates on its own, try the next action the user intended before the change. Check focus, input, and selection. Will the next keypress or tap still act on the same item? Could viewing turn into submitting? If the user has moved on, leave focus with them.
+
+For a review, prioritize severe consequences and frequent problems. Explain the starting state, action, feedback, and impact to justify tradeoffs and fixes. Screenshots can show entry points and visible states. Separate observations from inferences. With only code or static designs, explain how to verify timing and recovery.

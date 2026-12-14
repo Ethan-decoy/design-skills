@@ -1,0 +1,7 @@
+interface:
+  display_name: "界面配色"
+  short_description: "设计或审查界面配色、语义色与深浅主题，核对实际颜色组合"
+  default_prompt: "使用 $color-design，按我的要求设计或核验界面用色，结合实际背景、文字和状态说明取舍。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "设计讲评"
+  short_description: "讲评现有界面或比较候选稿，从画面细节说明审美判断与取舍理由"
+  default_prompt: "使用 $design-critique，结合界面想传达的效果，指出最影响你判断的画面细节并说明理由。"
+
+policy:
+  allow_implicit_invocation: true

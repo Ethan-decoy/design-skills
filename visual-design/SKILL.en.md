@@ -1,28 +1,30 @@
 ---
 name: visual-design
-description: "Design, improve, or review the visual presentation of software interfaces. Use when the user asks for an aesthetic review or when UI/UX work requires decisions about layout, composition, visual hierarchy, typography, color, or style."
+description: "Design, implement, or inspect layout, visual hierarchy, typography, imagery, and responsive reflow for software screens and components. Turn content and style into a usable screen, including incidental color choices. Skip mechanical asset or value substitutions."
 ---
 
 # Visual Design
 
 This is an English translation of [SKILL.md](SKILL.md). The Chinese original is the primary version for maintenance and validation.
 
-Use the existing interface, real content, brand assets, and user requirements to identify the audience, reading priorities, and intended product character. Follow confirmed design conventions. Apply useful image-to-text proportions, whitespace rhythms, or color relationships from reference images to the current content.
+Use real content and express the project's character through type, space, and the proportions of text and imagery. Preserve distinctive details of an existing interface and limit changes to what the current task needs.
 
-## Plan layout from tasks and content
+## Choose the composition
 
-When choosing a page structure, use the main task, information that must be visible together, and action order to arrange the primary area, supporting areas, and controls. Use the minimum usable widths of real content and controls, plus gaps and margins, to decide when areas can sit side by side or should reflow. For layout selection or narrow-screen tradeoffs, read [layout choices and checks (Chinese)](references/layout-decisions.md).
+Start with what people need to do here. In continuous reading, where should they pause? When cross-checking, how do they find their place again? For close inspection, which details need to be visible alongside which reference points? When several arrangements fit, weigh interruptions to the main task against the effort of looking back and forth.
 
-## Express the product's character visually
+Use the space actually available to content and controls to decide when to place regions side by side or reflow them. For structural choices, narrow screens, or breaks in reading rhythm, read [layout choices and checks (Chinese)](references/layout-decisions.md).
 
-Decide what should lead, what should support it, and in what order people should look. Use area, position, alignment, and light–dark contrast to organize the composition. Establish a rhythm among similar elements and introduce variation where it matters. Precision can come from aligning readouts on a common baseline. Calm can come from an uninterrupted flow of body text and a visually secondary toolbar. When several treatments express the hierarchy clearly, use the audience and product positioning to decide which visual qualities to emphasize. Explain how a consequential choice affects reading, use, or product recognition.
+## Make details support the subject
 
-Use the relationships between neighboring elements to convey meaning. Differences between spacing within and between groups can signal what belongs together. Font size, weight, line length, and line height shape the rhythm of reading. Test typography with long titles, numbers, units, or a mix of Chinese and Latin text from the actual content. Use content density to decide where to group elements closely and where to leave space.
+Zoom out to check density, tone, and balance. Walk through the main task at actual size. How do alignment, space, and repetition create emphasis? Which labels and actions belong to which objects? When reducing secondary emphasis, keep cues that help people find their place.
 
-Give colors and graphics clear roles. Compare how much space accent colors occupy and how they contrast with the background so people can distinguish branding, selection, and warnings when they appear together. Use text or shapes as additional cues for important states. Crop images to keep the subject visible. Keep the outlines and stroke weights of icons at the same level in harmony with the letterforms. Preserve the data meaning of colors assigned to values or categories in a chart.
+Look at how letterforms and leading affect the texture of a whole paragraph. Judge image detail at the size actually displayed. For body text, mixed scripts, dense readings, images, or icons, consult [type and imagery (Chinese)](references/type-and-image.md) as needed.
 
-## Build, improve, and review
+Respect established color roles, brand conventions, and chart encodings. Use text or shape cues so selection and warnings remain recognizable together.
 
-Use the full request to decide what to deliver. “Build a page for me to look at” calls for a viewable page. “Take a look and fix it” calls for changes to the existing work. Explain layout choices that affect the task when proposing a design. Preserve worthwhile visual qualities when making improvements. When rendering is possible, inspect relevant widths, real content, and overlapping states.
+## Check the result
 
-Give feedback in the conversation when the user asks only for an evaluation or to discuss possible changes. Identify the specific area, what you see, how it affects the design goal, and which choices are worth retaining or changing. Distinguish departures from confirmed conventions from optional style suggestions. When you have only style code, mark conclusions that depend on rendering as pending.
+Inspect the requested sizes and states. When in doubt, hold the content steady and try changing the one thing most likely to matter. Look for both gains and costs. For local edits, check adjacent content. If replacing content could affect the composition, try a likely variation even in a static mockup, then recheck hierarchy, grouping, and access to actions with the original content.
+
+Deliver the proposal, viewable page, or direct changes requested. For review alone, identify specific locations, effects, and tradeoffs without changing the work. If you cannot render, estimate the fit and flag what still needs visual confirmation.

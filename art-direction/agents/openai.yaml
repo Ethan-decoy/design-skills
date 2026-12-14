@@ -1,0 +1,7 @@
+interface:
+  display_name: "艺术指导"
+  short_description: "从产品内容中构思美术方向，试排关键画面，确定哪些特征值得延续"
+  default_prompt: "使用 $art-direction，结合受众、内容和现有约定，为产品确立美术方向，按我的要求交付构思、试排或界面。"
+
+policy:
+  allow_implicit_invocation: true
