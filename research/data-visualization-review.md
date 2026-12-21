@@ -1,6 +1,6 @@
 # 数据可视化审阅 · 读者能从图上核实哪句话
 
-2026-12-13　审阅对象为工作区的[中文主稿](../data-visualization/SKILL.md)、[英文译稿](../data-visualization/SKILL.en.md)、[图表选型与核验](../data-visualization/references/chart-decisions.md)和[调用配置](../data-visualization/agents/openai.yaml)。行号对应审阅时的版本。本轮未修改技能。
+2026-12-13　审阅对象为工作区的[中文主稿](../data-visualization/SKILL.md)、当时的英文译稿、[图表选型与核验](../data-visualization/references/chart-decisions.md)和[调用配置](../data-visualization/agents/openai.yaml)。行号对应审阅时的版本。本轮未修改技能。
 
 **建议保留一个入口和一份参考。下一轮最值得补的是怎样把读者的问题变成一组能直接比较的图形，以及怎样检查图上的结论有没有超出证据。** 现稿对是否画图、分母、缺测、色阶和筛选范围已经有可执行的判断。遇到几个都讲得通的画法，主稿只说用排序、对齐和标注引导读者，较少说明为什么选这一种。
 

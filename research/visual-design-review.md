@@ -1,6 +1,6 @@
 # 视觉设计审阅 · 主体摆好之后，视线怎么接着走？
 
-2026-12-13　审阅工作区的[中文主稿](../visual-design/SKILL.md)、[英文译稿](../visual-design/SKILL.en.md)、[布局选型与复核](../visual-design/references/layout-decisions.md)、[排印与图形](../visual-design/references/type-and-image.md)和[调用配置](../visual-design/agents/openai.yaml)。行号对应本次快照。本轮未修改技能。
+2026-12-13　审阅工作区的[中文主稿](../visual-design/SKILL.md)、当时的英文译稿、[布局选型与复核](../visual-design/references/layout-decisions.md)、[排印与图形](../visual-design/references/type-and-image.md)和[调用配置](../visual-design/agents/openai.yaml)。行号对应本次快照。本轮未修改技能。
 
 **保留一个视觉设计入口。最值得改的是第 12、18 行。** 现稿擅长组织需要放在一起的对象，但对连续阅读、反复定位、辨认局部细节时该保住什么，给出的判断还不够具体。两道新题里，有无技能都做出了完成度较高的页面。差距集中在列宽如何影响下一段、图像如何连到编号等局部关系，整体审美没有呈现稳定的单向优势。
 
@@ -70,11 +70,11 @@ A 看图后放大桌面中文，改善第二段末行过短的问题。B 看到�
 
 ## 缩小看，能判断用户先看哪里吗？
 
-[主稿](../visual-design/SKILL.md#让细节服务于主体)建议缩小画面，确认「最重的一块落在主角上」。**缩图适合检查大块明暗和面积分配，单凭它无法判定用户先看哪里，也无法确认任务所需的层级是否清楚。**
+当时的视觉设计主稿建议缩小画面，确认「最重的一块落在主角上」。**缩图适合检查大块明暗和面积分配，单凭它无法判定用户先看哪里，也无法确认任务所需的层级是否清楚。**
 
 [Owens 等（2019，实验二）](https://link.springer.com/article/10.1186/s41235-019-0192-1)让参与者从快速闪过的网页截图中辨认指定类别。纳入分析的 21 人在最小尺寸、低或中等分辨率下，仍能辨认搜索页，对新闻、购物和社交网络或博客页的辨认则未显著超过随机水平。这项实验测的是类别识别，不能据此推断注视顺序。
 
-[Leiva 等（2020，第 3、4 节）](https://userinterfaces.aalto.fi/mobile-saliency/resources/mobile-saliency.pdf)让 30 名中文母语者分批自由观看简体中文手机界面截图，共 193 张，每张展示 3.5 秒。元素面积与注视次数、注视时长均未呈现显著相关。面积只体现[视觉重量](../visual-design/references/type-and-image.md#图像与符号)的一部分。研究也没有单独放大某个控件来检验它是否更容易被发现。
+[Leiva 等（2020，第 3、4 节）](https://userinterfaces.aalto.fi/mobile-saliency/resources/mobile-saliency.pdf)让 30 名中文母语者分批自由观看简体中文手机界面截图，共 193 张，每张展示 3.5 秒。元素面积与注视次数、注视时长均未呈现显著相关。面积只体现[视觉重量](../visual-design/references/type-and-image.md#图形设计)的一部分。研究也没有单独放大某个控件来检验它是否更容易被发现。
 
 [Betz 等（2010，图 4）](https://doi.org/10.1167/10.3.15)用同一组 90 张德文网页截图比较了 48 人的眼动。研究者排除起始注视点，分析随后的 10 次注视。判断页面与搜索词是否相关时，注视点分布与自由浏览、判断目标受众时均有显著差异，后两者之间未见显著差异。
 

@@ -1,6 +1,6 @@
 # 人因工程审阅 · 做完了，付出了什么代价
 
-2026-12-13　审阅工作区的[中文主稿](../human-factors/SKILL.md)、[操作负担与验证](../human-factors/references/task-evaluation.md)、[英文译稿](../human-factors/SKILL.en.md)和[调用配置](../human-factors/agents/openai.yaml)。行号对应本次快照。本轮未修改技能。
+2026-12-13　审阅工作区的[中文主稿](../human-factors/SKILL.md)、[操作负担与验证](../human-factors/references/task-evaluation.md)、当时的英文译稿和[调用配置](../human-factors/agents/openai.yaml)。行号对应本次快照。本轮未修改技能。
 
 **保留一个入口。最值得改的是第 14 行的起点。** 现稿让评审追到最容易失误的一步。假如没有出错，馆员却把设备搁到推车上才做完，编辑每次都要重新打开记录才放心，或接班人靠私下追问才知道结果，这些额外动作才是值得追的线索。它们也可能是有效的工作策略，先问原因，再判断是否需要改动。
 

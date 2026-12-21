@@ -16,26 +16,34 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def section_ids(file):
+    """Match the plain Markdown headings used in the skill references."""
+    titles = re.findall(r"^#{1,6} +(.+)$", file.read_text(encoding="utf-8"), re.MULTILINE)
+    return {re.sub(r"[^\w -]", "", title.strip().lower()).replace(" ", "-") for title in titles}
+
+
 def check_skill(path):
     folder = path.parent
     name = folder.name
     require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name) and len(name) <= 64, name)
+    text = path.read_text(encoding="utf-8")
+    head, body = text.split("\n---\n", 1)
+    require(head.startswith("---\n") and body.strip(), path)
+    meta = yaml.safe_load(head)
+    require(meta["name"] == name, path)
+    desc = meta["description"]
+    require(isinstance(desc, str) and desc.strip() and len(desc) <= 1024, path)
+
     refs = set()
-    for doc in (path, folder / "SKILL.en.md"):
-        text = doc.read_text(encoding="utf-8")
-        head, body = text.split("\n---\n", 1)
-        require(head.startswith("---\n") and body.strip(), doc)
-        meta = yaml.safe_load(head)
-        require(meta["name"] == name, doc)
-        desc = meta["description"]
-        require(isinstance(desc, str) and desc.strip() and len(desc) <= 1024, doc)
-        for link in re.findall(r"\]\(([^)]+)\)", body):
-            if link.startswith(("https://", "http://", "#")):
-                continue
-            file = (folder / link.split("#")[0]).resolve()
-            require(file.is_relative_to(folder.resolve()) and file.is_file(), f"{doc}: {link}")
-            if doc == path:
-                refs.add(file)
+    for link in re.findall(r"\]\(([^)]+)\)", body):
+        if link.startswith(("https://", "http://", "#")):
+            continue
+        target, _, section = link.partition("#")
+        file = (folder / target).resolve()
+        require(file.is_relative_to(folder.resolve()) and file.is_file(), f"{path}: {link}")
+        if section and file.suffix == ".md":
+            require(section in section_ids(file), f"Missing section in {path}: {link}")
+        refs.add(file)
     for ref in (folder / "references").glob("*.md"):
         require(ref.resolve() in refs, f"Reference missing from {path}: {ref.name}")
     optional = folder / "agents" / "openai.yaml"

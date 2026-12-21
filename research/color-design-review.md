@@ -1,6 +1,6 @@
 # 界面配色审阅 · 两套配色都达标，为什么还会选不同的方案
 
-2026-12-13　审阅对象为当前工作区的 [color-design 中文主稿](../color-design/SKILL.md)、[英文译稿](../color-design/SKILL.en.md)、[配色取舍与核验](../color-design/references/color-decisions.md)与[调用配置](../color-design/agents/openai.yaml)。以下行号对应审阅时的版本。文末是建议稿，本轮未改技能。
+2026-12-13　审阅对象为当前工作区的 [color-design 中文主稿](../color-design/SKILL.md)、当时的英文译稿、[配色取舍与核验](../color-design/references/color-decisions.md)与[调用配置](../color-design/agents/openai.yaml)。以下行号对应审阅时的版本。文末是建议稿，本轮未改技能。
 
 **建议保留一个入口和一份参考。最值得补的是从零构思色调，以及切换主题后重新判断画面主次。** 现稿很会追查一块颜色为什么出了问题。面对「我要一点新鲜、带实验性的印刷感」这类没有参考图的委托，怎样把这份气质变成色彩关系，现稿给的帮助有限。
 

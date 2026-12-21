@@ -1,7 +1,7 @@
 interface:
   display_name: "交互设计"
   short_description: "设计与审查软件的导航、操作流程、状态反馈、焦点和任务恢复"
-  default_prompt: "使用 $interaction-design 设计或走查交互，核对操作范围、生效时机和中断后的恢复路径。"
+  default_prompt: "使用 $interaction-design 设计或走查这条操作路径，核对每一步作用于谁、何时生效、中断后怎样继续。"
 
 policy:
   allow_implicit_invocation: true

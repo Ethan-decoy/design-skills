@@ -1,6 +1,6 @@
 # 设计讲评审阅 · 哪条意见值得改变决定
 
-2026-12-13　审阅工作区的[中文主稿](../design-critique/SKILL.md)、[讲评与比较](../design-critique/references/critique.md)、[英文译稿](../design-critique/SKILL.en.md)和[调用配置](../design-critique/agents/openai.yaml)。下文行号指这次审阅的版本，技能文件保持原样。
+2026-12-13　审阅工作区的[中文主稿](../design-critique/SKILL.md)、[讲评与比较](../design-critique/references/critique.md)、当时的英文译稿和[调用配置](../design-critique/agents/openai.yaml)。下文行号指这次审阅的版本，技能文件保持原样。
 
 **保留独立入口。优先解决两个问题。作品哪里让人产生这种感受？若几种读法都说得通，为什么这一条足以改变决定？** 现稿前一问做得较好，后一问散落在例子里。这轮有七对评语，其中涉及选稿的四对结论相同。最有用的增量出现在讲评人能指出改动可能毁掉的关系时。
 

@@ -12,7 +12,7 @@
 
 ## 技能是否合适，要分开看三个问题
 
-1. **能否被发现。** 本机安装的 12 个文件与仓库标签逐一核对，内容完全一致。三个入口通过本地格式校验，目录名、名称、描述、正文和相对引用符合 [Agent Skills 格式规范](https://agentskills.io/specification)。三个入口各指向一份按需参考，英文译文与中文的主要决定一致。每个目录只有一个标准入口，参考资料为中文，符合[仓库的语言声明](../README.md#语言)。
+1. **能否被发现。** 本机安装的 12 个文件与仓库标签逐一核对，内容完全一致。三个入口通过本地格式校验，目录名、名称、描述、正文和相对引用符合 [Agent Skills 格式规范](https://agentskills.io/specification)。三个入口各指向一份按需参考，英文译文与中文的主要决定一致。每个目录只有一个标准入口，参考资料为中文，符合当时的语言声明。
 2. **是否选得合适。** 描述影响加载，正文指导加载后的行为。客户端可能提供不同的候选目录及选择方式。下文把只看描述的模拟和实际请求中报告的读取路径分开记录。[客户端加载机制](https://agentskills.io/client-implementation/adding-skills-support) · [描述评测方法](https://agentskills.io/skill-creation/optimizing-descriptions)
 3. **是否改善交付。** 对同一需求分别生成有技能与无技能的结果，核对可观察差异。评价选片效率时看能否找出有座场次，评价图表时看能否分辨零、缺测和未完周期。只检查关键词或是否出图会漏掉这些差异。[Agent Skills 输出评测指南](https://agentskills.io/skill-creation/evaluating-skills)
 
@@ -39,7 +39,7 @@
 
 **再审同一张画面，结果反而趋同。** 两个新的独立上下文分别在读取和不读取视觉技能的条件下审查 A 的三张截图。两者都建议保留斜章，并把宽屏上的余票移近开场时间。未加载组指出 737 px 时售罄场次因折行占据更多版面，加载组肯定折行后仍能对齐。前者关注哪一场最显眼，后者关注逐列核对。对「挑还能看的场次」这一目标，我会优先检验时间和票况能否一并看清。[Carbon 的任务、层级与邻近关系](https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/guidelines)
 
-这组结果把改进机会指向了[构建后的复核](../visual-design/SKILL.md#构建改进与审查)。现有正文已要求有条件时渲染，值得补上复核用的具体问题。选片页可以问「今晚还能选哪两场」，复核页可以问「哪个编号对应当前待复核照片」。这是一项待验证的改写建议。生成时没有渲染反馈，完整执行现有复核要求后能否发现该问题，仍有待检验。
+这组结果把改进机会指向了[构建后的复核](../visual-design/SKILL.md#视觉设计)。现有正文已要求有条件时渲染，值得补上复核用的具体问题。选片页可以问「今晚还能选哪两场」，复核页可以问「哪个编号对应当前待复核照片」。这是一项待验证的改写建议。生成时没有渲染反馈，完整执行现有复核要求后能否发现该问题，仍有待检验。
 
 [原有研究笔记](visual-design.md#视觉设计需要作哪些判断)对 [VisAWI 原始研究](https://www.uni-muenster.de/OWMS/uploads/drafts_thielsch/pdf/moshagen_2010.pdf) 和 [Seckler 等人的五项截图实验](https://edoc.unibas.ch/entities/publication/cb4fcc08-1fa2-422d-abdf-4e79f8bd9ae2)概述基本准确。它们支持把简洁性、多样性、色彩和整体制作质量分别讨论。网站样本的平均偏好不能直接决定工业软件的风格，更不能说明实际操作时间。后者应以[用户完成任务的观察](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing)验证。
 
@@ -107,27 +107,27 @@
 
 ### 视觉设计
 
-**表单拆页的条件比引文更窄。** [布局参考](../visual-design/references/layout-decisions.md#根据任务选结构)把拆页限定在有分支或内容复杂的任务。它引用的 GOV.UK 问题页模式建议先试[一页一问](https://design-system.service.gov.uk/patterns/question-pages/#start-by-asking-one-question-per-page)，再根据用户研究决定是否[合并相关问题](https://design-system.service.gov.uk/patterns/question-pages/#asking-multiple-questions-on-a-page)。出生日期的年月日可以同页填写。内部人员反复录入时，若实测合并能减少来回切换，也可同页多问。这属于设计模式的适用范围问题。不能把一页一问或同页填写推广到所有产品。
+**表单拆页的条件比引文更窄。** [布局参考](https://github.com/Ethan-decoy/design-skills/blob/5b9bcacd30e25f3e22ec6ce6712c4496a0b986d2/visual-design/references/layout-decisions.md#根据任务选结构)把拆页限定在有分支或内容复杂的任务。它引用的 GOV.UK 问题页模式建议先试[一页一问](https://design-system.service.gov.uk/patterns/question-pages/#start-by-asking-one-question-per-page)，再根据用户研究决定是否[合并相关问题](https://design-system.service.gov.uk/patterns/question-pages/#asking-multiple-questions-on-a-page)。出生日期的年月日可以同页填写。内部人员反复录入时，若实测合并能减少来回切换，也可同页多问。这属于设计模式的适用范围问题。不能把一页一问或同页填写推广到所有产品。
 
-**选中标记还要能看清。** [视觉设计](../visual-design/SKILL.md#把产品气质落实到画面)建议用文字或形状补足颜色线索，符合 [WCAG 2.2 用色要求](https://www.w3.org/TR/WCAG22/#use-of-color)。以[照片复核页](../research/visual-design.md#用零件照片复核页推演一次)为例，若 Web 项目要求达到 AA，常规大小的「待复核」文字与背景的对比度至少为 [4.5∶1](https://www.w3.org/TR/WCAG22/#contrast-minimum)。若用户靠自绘复选框内的勾号分辨选中状态，还要检查勾号与相邻底色的对比度是否达到 [3∶1](https://www.w3.org/TR/WCAG22/#non-text-contrast)。
+**选中标记还要能看清。** [视觉设计](../visual-design/SKILL.md#视觉设计)建议用文字或形状补足颜色线索，符合 [WCAG 2.2 用色要求](https://www.w3.org/TR/WCAG22/#use-of-color)。以[照片复核页](../research/visual-design.md#用零件照片复核页推演一次)为例，若 Web 项目要求达到 AA，常规大小的「待复核」文字与背景的对比度至少为 [4.5∶1](https://www.w3.org/TR/WCAG22/#contrast-minimum)。若用户靠自绘复选框内的勾号分辨选中状态，还要检查勾号与相邻底色的对比度是否达到 [3∶1](https://www.w3.org/TR/WCAG22/#non-text-contrast)。
 
 ### 交互设计
 
-**保留「结果待确认」及重试前提。** [状态参考](../interaction-design/references/states-and-focus.md#同一位置显示不同状态时)建议在系统支持查询时先查结果。[HTTP 202](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3) 表示请求已受理，处理尚未完成。若等待响应超时，连请求是否已受理都可能未知。按 [RFC 9110 §9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)，使用非幂等方法时，客户端通常不应自动重发，除非能确认重复提交与提交一次的预期效果相同，或原请求未生效。优先提供「核对提交结果」属于界面设计判断。
+**保留「结果待确认」及重试前提。** [状态参考](../interaction-design/references/states-and-focus.md#状态与恢复)建议在系统支持查询时先查结果。[HTTP 202](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3) 表示请求已受理，处理尚未完成。若等待响应超时，连请求是否已受理都可能未知。按 [RFC 9110 §9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)，使用非幂等方法时，客户端通常不应自动重发，除非能确认重复提交与提交一次的预期效果相同，或原请求未生效。优先提供「核对提交结果」属于界面设计判断。
 
-**先确认弹窗是否模态，再检查焦点。** [焦点参考](../interaction-design/references/states-and-focus.md#恢复操作上下文和键盘焦点)已说明打开与关闭时的焦点位置。按 [WAI-ARIA APG 的模态框惯例](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/#keyboardinteraction)，框外内容应暂时无法操作，`Tab` 与 `Shift+Tab` 在框内循环，`Escape` 可以关闭。WCAG 2.2 要求[能用键盘离开](https://www.w3.org/TR/WCAG22/#no-keyboard-trap)且[焦点顺序保留含义和可操作性](https://www.w3.org/TR/WCAG22/#focus-order)。具体按键来自 [APG 实践指南](https://www.w3.org/WAI/ARIA/apg/about/introduction/#apgisnotanormativestandard)。非模态面板可能需要允许切回主内容。
+**先确认弹窗是否模态，再检查焦点。** [焦点参考](../interaction-design/references/states-and-focus.md#web-弹出内容)已说明打开与关闭时的焦点位置。按 [WAI-ARIA APG 的模态框惯例](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/#keyboardinteraction)，框外内容应暂时无法操作，`Tab` 与 `Shift+Tab` 在框内循环，`Escape` 可以关闭。WCAG 2.2 要求[能用键盘离开](https://www.w3.org/TR/WCAG22/#no-keyboard-trap)且[焦点顺序保留含义和可操作性](https://www.w3.org/TR/WCAG22/#focus-order)。具体按键来自 [APG 实践指南](https://www.w3.org/WAI/ARIA/apg/about/introduction/#apgisnotanormativestandard)。非模态面板可能需要允许切回主内容。
 
 ### 数据可视化
 
-**区分时间点与时间段。** [图表选型参考](../data-visualization/references/chart-decisions.md#用读者任务决定形式)提示检查周期和口径，还可给出一个直接影响选图的例子。月末库存是时点值，可优先考虑折线。每月新增工单是期间累计量，可优先考虑柱图。定期采集意外中断时保留缺口，不规则采样可用标记显示实际采样时刻。这是[英国国家统计局的选图建议](https://service-manual.ons.gov.uk/data-visualisation/chart-types/choosing-a-chart-type#stock-or-flow-data-in-change-over-time-charts)及[折线图实践](https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#irregular-and-missing-data)，仍要结合读者问题。
+**区分时间点与时间段。** [图表选型参考](../data-visualization/references/chart-decisions.md#让图形和数字各有用处)提示检查周期和口径，还可给出一个直接影响选图的例子。月末库存是时点值，可优先考虑折线。每月新增工单是期间累计量，可优先考虑柱图。定期采集意外中断时保留缺口，不规则采样可用标记显示实际采样时刻。这是[英国国家统计局的选图建议](https://service-manual.ons.gov.uk/data-visualisation/chart-types/choosing-a-chart-type#stock-or-flow-data-in-change-over-time-charts)及[折线图实践](https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#irregular-and-missing-data)，仍要结合读者问题。
 
-**先确定读者要跨图比较什么。** [尺度说明](../data-visualization/SKILL.md#让读法与数据含义一致)同时提到共用尺度和标清刻度差异，容易让人以为标注就能解决可比性。假设甲厂月产量从 4 件增至 6 件，乙厂从 40 件增至 60 件。等高小图分别用 0–10、0–100 的纵轴，两条线会升高同样距离。要比较增量，可按[英国国家统计局的分面图指南](https://service-manual.ons.gov.uk/data-visualisation/chart-types/small-multiple-charts#axis-scale)统一横纵轴尺度。比较增长率时，可直接标出两厂均增长 50%。
+**先确定读者要跨图比较什么。** [尺度说明](../data-visualization/references/chart-decisions.md#按读图任务检查尺度)同时提到共用尺度和标清刻度差异，容易让人以为标注就能解决可比性。假设甲厂月产量从 4 件增至 6 件，乙厂从 40 件增至 60 件。等高小图分别用 0–10、0–100 的纵轴，两条线会升高同样距离。要比较增量，可按[英国国家统计局的分面图指南](https://service-manual.ons.gov.uk/data-visualisation/chart-types/small-multiple-charts#axis-scale)统一横纵轴尺度。比较增长率时，可直接标出两厂均增长 50%。
 
-**网页图表缺少等效文本的核验。** [图表复核](../data-visualization/SKILL.md#核验与审查)关注可见标注和读数。适用 [WCAG 2.2 1.1.1](https://www.w3.org/TR/WCAG22/#non-text-content) 时，承载信息的图表还需提供实现同一目的的文本替代。可参考 [W3C 的复杂图像示例](https://www.w3.org/WAI/tutorials/images/complex/#example-1-description-containing-structured-information)，用短说明指向趋势解读和可读数据表。筛选到上述两厂后，只读替代内容也应能判断乙厂增量更大、两厂增速相同。
+**网页图表缺少等效文本的核验。** [图表复核](../data-visualization/SKILL.md#审查已有图表)关注可见标注和读数。适用 [WCAG 2.2 1.1.1](https://www.w3.org/TR/WCAG22/#non-text-content) 时，承载信息的图表还需提供实现同一目的的文本替代。可参考 [W3C 的复杂图像示例](https://www.w3.org/WAI/tutorials/images/complex/#example-1-description-containing-structured-information)，用短说明指向趋势解读和可读数据表。筛选到上述两厂后，只读替代内容也应能判断乙厂增量更大、两厂增速相同。
 
 ### 三个技能如何分工
 
-**筛选范围可以有意不同。** [交互技能](../interaction-design/SKILL.md#让操作和反馈对应)先确定影响范围，[图表技能](../data-visualization/SKILL.md#让读法与数据含义一致)强调同步标题、汇总和图形。如果华北趋势要和全国均值对照，区域筛选只应改变华北数据。全国卡片保留全国范围，明确标为固定对照，双方仍按同一指标和时间比较。两次相关试答都能识别这个例外，建议用一句话消除歧义。这是对产品任务的判断。
+**筛选范围可以有意不同。** [交互技能](../interaction-design/SKILL.md#让人预见操作结果)先确定影响范围，[图表技能](../data-visualization/references/chart-decisions.md#按读图任务检查尺度)强调同步标题、汇总和图形。如果华北趋势要和全国均值对照，区域筛选只应改变华北数据。全国卡片保留全国范围，明确标为固定对照，双方仍按同一指标和时间比较。两次相关试答都能识别这个例外，建议用一句话消除歧义。这是对产品任务的判断。
 
 **页面间的信息组织。** [交互入口](../interaction-design/SKILL.md#交互设计)已经关心用户从哪里进入、如何继续。对菜单难找的场景，可加一句「按使用者寻找对象或完成任务的方式分组，用他们认识的名称，从没有路径提示的入口走一次」。上述盘点案例说明，找得到复核入口和进去后能接着处理可以放在一次走查里。无需单设第四个技能。[USWDS 侧栏导航](https://designsystem.digital.gov/components/side-navigation/#guidance)建议核对当前位置并测试深度与广度，[WCAG 2.4.6](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html)要求相关标题和标签描述主题或目的。
 
@@ -139,12 +139,12 @@
 
 | 优先顺序与位置 | 候选措辞 | 验证方式 |
 | --- | --- | --- |
-| 1 · [视觉布局参考](../visual-design/references/layout-decisions.md#根据任务选结构) | 按一个完整问题组织相关字段。初次办理可先试一页一问。高频录入或需要交叉核对时，结合实际走查决定哪些问题同页。 | 三个独立问题分别给首次办理者和照纸表补录的坐席，检查是否能解释两种布局。 |
-| 2 · [视觉正文](../visual-design/SKILL.md#构建改进与审查) | 有渲染条件时，用真实内容在相关宽度和叠加状态下完成一次主要任务。若最先吸引注意的元素妨碍判断，调整主次后再看。 | 先找两场有座电影，再换成找待复核照片。记录读错对象、遗漏状态与不必要的来回核对。 |
-| 3 · [数据正文](../data-visualization/SKILL.md#让读法与数据含义一致) | 同一筛选范围内的标题、汇总与图形一起更新。保留有意设置的固定对照，标清其范围。 | 交替测试「全国卡应联动」与「全国卡是固定基准」，检查清除筛选后的结果。 |
-| 4 · [交互参考](../interaction-design/references/states-and-focus.md#恢复操作上下文和键盘焦点) | Web 模态框打开期间让背景不可操作，双向 Tab 都留在框内，并提供清楚的键盘退出路径。 | 检查触发控件被移除和仍存在两种情境，另用非模态面板作反例。 |
+| 1 · [视觉布局参考](https://github.com/Ethan-decoy/design-skills/blob/5b9bcacd30e25f3e22ec6ce6712c4496a0b986d2/visual-design/references/layout-decisions.md#根据任务选结构) | 按一个完整问题组织相关字段。初次办理可先试一页一问。高频录入或需要交叉核对时，结合实际走查决定哪些问题同页。 | 三个独立问题分别给首次办理者和照纸表补录的坐席，检查是否能解释两种布局。 |
+| 2 · [视觉正文](../visual-design/SKILL.md#视觉设计) | 有渲染条件时，用真实内容在相关宽度和叠加状态下完成一次主要任务。若最先吸引注意的元素妨碍判断，调整主次后再看。 | 先找两场有座电影，再换成找待复核照片。记录读错对象、遗漏状态与不必要的来回核对。 |
+| 3 · [数据正文](../data-visualization/references/chart-decisions.md#按读图任务检查尺度) | 同一筛选范围内的标题、汇总与图形一起更新。保留有意设置的固定对照，标清其范围。 | 交替测试「全国卡应联动」与「全国卡是固定基准」，检查清除筛选后的结果。 |
+| 4 · [交互参考](../interaction-design/references/states-and-focus.md#变化发生时下一步落在哪里) | Web 模态框打开期间让背景不可操作，双向 Tab 都留在框内，并提供清楚的键盘退出路径。 | 检查触发控件被移除和仍存在两种情境，另用非模态面板作反例。 |
 
-图表的等效文本、可比尺度与选中态对比度，适合在现有参考就近补充。超时重试已在两组试答中得到谨慎处理，保留现有篇幅即可。暂不扩大三个描述里的关键词。单一结论通常用文字即可，用户指定图或交付格式时应优先遵守请求。这条优先级可以在下次调整[数据技能首段](../data-visualization/SKILL.md#先判断是否需要图表)时顺手写清。
+图表的等效文本、可比尺度与选中态对比度，适合在现有参考就近补充。超时重试已在两组试答中得到谨慎处理，保留现有篇幅即可。暂不扩大三个描述里的关键词。单一结论通常用文字即可，用户指定图或交付格式时应优先遵守请求。这条优先级可以在下次调整[数据技能首段](../data-visualization/SKILL.md#数据可视化)时顺手写清。
 
 **研究资料维护。** [视觉研究笔记](visual-design.md#ai-能从哪些输入获得引导)引用的模型前端案例仍可在[指定版本的指南](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.2-astra)找到。原链接使用[滚动更新的默认页](https://developers.openai.com/api/docs/guides/latest-model)，本次默认版本已经变化。建议同步固定版本链接。此项只影响研究依据的可追溯性。
 

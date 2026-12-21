@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>等一口气 · 三组手机首屏</title>
+<style>
+*{box-sizing:border-box}html{background:#f1f2ee;color:#193433;font:15px/1.6 "Microsoft YaHei UI",system-ui,sans-serif}
+body{margin:0 auto;padding:clamp(18px,4vw,60px) 18px;max-width:1176px}
+h1{margin:0;font:600 clamp(26px,3.1vw,38px)/1.4 "Songti SC","SimSun",serif;letter-spacing:.05em}
+h1 span{font:500 15px "Microsoft YaHei UI",sans-serif;letter-spacing:.04em;vertical-align:middle;color:#526460;margin-left:1em}
+header,.tools,.states,section,.choices{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.tools{justify-content:space-between}header{padding-bottom:14px;border-bottom:1px solid #c5ceca}
+.tools{margin:20px 0}p{margin:6px 0}section{align-items:flex-start;justify-content:center;gap:30px}
+figure{flex:1 1 300px;max-width:360px;margin:0}figcaption{display:flex;align-items:baseline;justify-content:space-between;min-height:37px}
+strong{font:600 22px Georgia,serif}small,.meta{color:#546863;font-size:13px}
+img{display:block;width:100%;height:auto;box-shadow:0 2px 16px #16383210;outline:1px solid #1a363418}
+button,label{color:inherit;border:1px solid #acbbb5;border-radius:30px;background:transparent;font:inherit;cursor:pointer;padding:6px 15px}
+button:hover,label:hover{background:#e5ebe7}.states{gap:6px}.states b{padding-right:6px;font-weight:500}
+.state{position:absolute;width:1px;height:1px;opacity:0}
+#s1:checked~.tools [for=s1],#s2:checked~.tools [for=s2],#show:checked~.tools [for=show]{background:#193f3d;color:white;border-color:#193f3d}
+#s1:focus-visible~.tools [for=s1],#s2:focus-visible~.tools [for=s2],#show:focus-visible~.tools [for=show]{outline:3px solid #b76e2c;outline-offset:3px}
+#s1:checked~section .next,#s2:checked~section .start,#show:not(:checked)~section .meta,#show:checked~.tools .hide,#show:not(:checked)~.tools .reveal{display:none}
+footer{margin-top:26px;border-top:1px solid #c5ceca;display:flex;align-items:baseline;justify-content:space-between;gap:7px;flex-wrap:wrap;padding-top:12px}
+details{max-width:780px}summary{cursor:pointer}details p{margin:12px auto;line-height:1.9}
+@media(max-width:730px){section{gap:20px}.tools{position:sticky;top:0;background:#f1f2ee;z-index:2;padding:10px 0}.states b{display:none}.tools label,.tools button{font-size:14px;padding:5px 10px}header{gap:5px}}
+</style>
+</head>
+<body>
+<header><h1>等一口气<span>手机首屏试作</span></h1><small>三组匿名方案　/　360 × 540 px</small></header>
+<p style="margin-top:18px">先看哪一稿最打动你。再选一处去等江豚，切换地点，看看哪一稿最能帮你拿主意。</p>
+<input class="state" id="s1" type="radio" name="state" checked><input class="state" id="s2" type="radio" name="state"><input class="state" id="show" type="checkbox">
+<div class="tools"><div class="states"><b>选中地点</b><label for="s1">灯塔</label><label for="s2">老码头</label></div>
+<div class="choices"><button id="swap" type="button">轮换顺序</button><label for="show"><span class="hide">揭示条件</span><span class="reveal">隐藏条件</span></label></div></div>
+<section id="panels" aria-label="三组首屏对照">
+<figure><figcaption><strong>A</strong><span class="meta">无技能　0 字符</span></figcaption>
+  <img class="start" alt="A 稿，选中灯塔" width="360" height="540" src="a-start.png">
+  <img class="next" alt="A 稿，选中老码头" width="360" height="540" src="a-next.png">
+</figure>
+<figure><figcaption><strong>B</strong><span class="meta">六项分开　15,576 字符</span></figcaption>
+  <img class="start" alt="B 稿，选中灯塔" width="360" height="540" src="b-start.png">
+  <img class="next" alt="B 稿，选中老码头" width="360" height="540" src="b-next.png">
+</figure>
+<figure><figcaption><strong>C</strong><span class="meta">合并正文　19,286 字符</span></figcaption>
+  <img class="start" alt="C 稿，选中灯塔" width="360" height="540" src="c-start.png">
+  <img class="next" alt="C 稿，选中老码头" width="360" height="540" src="c-next.png">
+</figure>
+</section>
+<footer><details><summary>查看原始委托与试作设置</summary><p>我们在做个看江豚的小程序，叫「等一口气」。打开就想看上周哪个地方更常见到江豚，好挑个地方去等。志愿者每回都守半小时，桥头去了 10 回，有 4 回看见，柳堤 4 回里有 3 回看见，灯塔去了 5 回都没见，老码头上周没人去。点一个地点，下面就看那里的记录。直接给我看看手机第一屏，刚打开停在灯塔，点了老码头是什么样也给一张。别的你定。</p><p>三个独立上下文用相同的字体环境与渲染工具制作两张静态稿，均可看稿后修改一次。六入口组按需选择本次基版改写前的技能。合并组将六份说明和正文按相同顺序拼入一份，保留相同的参考内容。无技能组只收到委托和制作条件。</p><p>揭示后的字符数统计各组读取的技能正文和参考文件，统一换行，去除各文件首尾空白，每份文件计一次，包含文件头和 Markdown 标记，另行展示的技能目录不计入。</p></details><small>切换的是两张静态稿，每种条件只试作一组。</small></footer>
+<script>
+const panels=document.getElementById('panels');
+document.getElementById('swap').onclick=()=>panels.append(panels.firstElementChild);
+</script>
+</body>
+</html>

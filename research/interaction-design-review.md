@@ -1,6 +1,6 @@
 # 交互设计审阅 · 焦点移过去以后，下一次按键做什么？
 
-2026-12-13　审阅当前工作区的[中文主稿](../interaction-design/SKILL.md)、[导航与信息组织](../interaction-design/references/navigation.md)、[状态、反馈与焦点](../interaction-design/references/states-and-focus.md)、[英文译稿](../interaction-design/SKILL.en.md)和[调用配置](../interaction-design/agents/openai.yaml)。行号对应本次快照。本轮未修改技能。
+2026-12-13　审阅当前工作区的[中文主稿](../interaction-design/SKILL.md)、[导航与信息组织](../interaction-design/references/navigation.md)、[状态、反馈与焦点](../interaction-design/references/states-and-focus.md)、当时的英文译稿和[调用配置](../interaction-design/agents/openai.yaml)。行号对应本次快照。本轮未修改技能。
 
 **建议保留一个交互设计入口和两份按需参考。最值得加强的是判断一次操作究竟会做什么，尤其在界面自行变化的那一刻。** 现稿能帮助设计者分清「请求已收到」「结果未定」「已保存」，也提醒走查焦点落点。两份实际原型仍出现了同一个问题。焦点从「查询」移到「保存」后，原本准备查询的那次回车可以直接提交新稿。
 
